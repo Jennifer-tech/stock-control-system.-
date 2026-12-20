@@ -7,7 +7,7 @@ from validators import (
     prompt_confirmation,
     prompt_int,
     prompt_non_empty,
-    prompt_password,
+    prompt_password
 )
 
 HASH_ITERATIONS = 100_000
