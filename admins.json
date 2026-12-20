@@ -1,0 +1,6 @@
+{
+    "admin": {
+            "salt": "<random-hex-salt>",
+            "hash": "<hashed-password>"
+    }
+}
